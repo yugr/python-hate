@@ -797,3 +797,12 @@ and upgrading dependencies later on to get bugfixes and security patches.
 
 For more details see the excellent ["Dependency hell: a library author's guide" talk](https://www.youtube.com/watch?v=OaBhcueqNqw)
 and an alternative view in [Should You Use Upper Bound Version Constraints?](https://iscinumpy.dev/post/bound-version-constraints/)
+
+## Virtualenvs are immovable
+
+Virtualenv can't be moved to new location due to
+clever [design decision](https://discuss.python.org/t/making-venvs-relocatable-friendly/96177/2)
+to encode absolute path in activation scripts.
+
+There are [workarounds](https://stackoverflow.com/questions/32407365/can-i-move-a-virtualenv)
+of varied cleverness.
